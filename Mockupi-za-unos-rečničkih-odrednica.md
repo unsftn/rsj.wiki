@@ -4,5 +4,5 @@ Sve stranice će imati isti header u kome je logotip, search bar na sredini, dug
 
 Početna stranica bi trebalo da prikaže aktuelne izmene u rečniku, npr. poslednje kreirane odrednice, poslednje izmenjene odrednice i najčešće pregledane odrednice.
 
-!(Početna stranica)[https://raw.githubusercontent.com/unsftn/rsj/main/docs/recnik/mockups/recnik01.png]
+![Početna stranica](https://raw.githubusercontent.com/unsftn/rsj/main/docs/recnik/mockups/recnik01.png)
 
